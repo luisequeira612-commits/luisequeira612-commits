@@ -16,7 +16,7 @@
 
 I make apps for my own use: tools to learn languages, games, and whatever else I feel like building. I use AI tools to help write the code, and I test and improve everything myself.
 
-### Projects
+### Featured Projects
 
 <table>
   <tr>

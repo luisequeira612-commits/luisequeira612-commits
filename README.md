@@ -14,7 +14,7 @@
 
 ### About Me
 
-I make apps for my own use: tools to learn languages, games, and whatever else I feel like building. I use AI tools to help write the code, and I test and improve everything myself.
+I enjoy turning ideas into useful apps, from language-learning tools to games. AI helps me with the code, while I focus on shaping each idea, deciding how things should work, testing the results, and making improvements.
 
 ### Featured Projects
 
@@ -25,7 +25,7 @@ I make apps for my own use: tools to learn languages, games, and whatever else I
       <a href="https://luisequeira612-commits.github.io/bahasa-studio/">
         <img src="assets/IMG_20261216_010347.jpg" width="100%" alt="Guardi language-learning app interface">
       </a>
-      <p>A progressive web app for learning languages from Spanish, with courses, vocabulary practice, progress tracking, and offline support.</p>
+      <p>A language-learning PWA for Spanish speakers, with structured courses, vocabulary practice, progress tracking, and offline learning.</p>
       <p>
         <a href="https://github.com/luisequeira612-commits/bahasa-studio">Repository</a>
         ·
@@ -37,7 +37,7 @@ I make apps for my own use: tools to learn languages, games, and whatever else I
       <a href="https://luisequeira612-commits.github.io/pomares-manager/">
         <img src="assets/IMG_20261216_010413.jpg" width="100%" alt="Pomares Manager baseball gamecast interface">
       </a>
-      <p>A baseball management game inspired by Nicaragua's Germán Pomares Championship. Build a team, manage your roster, and follow the season through Gamecast.</p>
+      <p>A baseball management game inspired by Nicaragua's Germán Pomares Championship. Build and manage a team, shape your roster, and follow the season through Gamecast.</p>
       <p>
         <a href="https://github.com/luisequeira612-commits/pomares-manager">Repository</a>
         ·

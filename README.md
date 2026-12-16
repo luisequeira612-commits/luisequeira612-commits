@@ -1,39 +1,42 @@
-<h1 align="center">Luis Sequeira</h1>
+<h1 align="center">Hey, I'm Luis 👋</h1>
 
 <p align="center">
-  <strong>Desarrollo web · Tecnología · Aprendizaje continuo</strong>
+  <em>I build my own apps, with a little help from AI.</em>
 </p>
 
 <p align="center">
-  <img src="assets/file_000000003ea081f4b96781a0d5be3549.png" width="100%" alt="Shukaku, la bestia de una cola, en una tormenta de arena">
+  <img src="assets/file_000000003ea081f4b96781a0d5be3549.png"
+       width="100%"
+       alt="Shukaku — sand and desert themed banner">
 </p>
 
 ---
 
-### 👨‍💻 Sobre mí
+### About Me
 
-Soy apasionado por la tecnología y la programación.
+I make apps for my own use: tools to learn languages, games, and whatever else I feel like building. I use AI tools to help write the code, and I test and improve everything myself.
 
-### 🧰 Languages & Tools
+### Projects
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-</p>
-
-### 🏜️ GitHub Statistics
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=luisequeira612-commits&show_icons=true&hide_border=true&rank_icon=github&bg_color=15110F&title_color=E6B566&icon_color=C75B39&text_color=D9C7A3&cache_seconds=86400" alt="GitHub statistics — Gaara sand theme">
-</p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=luisequeira612-commits&layout=compact&hide_border=true&bg_color=15110F&title_color=E6B566&text_color=D9C7A3&cache_seconds=86400" alt="Most used languages — Gaara sand theme">
-</p>
-
----
-
-<p align="center">
-  <i>Building, learning and improving one commit at a time.</i>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌍 Guardi</h3>
+      <p>A progressive web app for learning languages from Spanish, with courses, vocabulary practice, progress tracking, and offline support.</p>
+      <p>
+        <a href="https://github.com/luisequeira612-commits/bahasa-studio">Repository</a>
+        ·
+        <a href="https://luisequeira612-commits.github.io/bahasa-studio/">Live App</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚾ Pomares Manager</h3>
+      <p>A baseball management game inspired by Nicaragua's Germán Pomares Championship. Build a team, manage your roster, and follow the season through Gamecast.</p>
+      <p>
+        <a href="https://github.com/luisequeira612-commits/pomares-manager">Repository</a>
+        ·
+        <a href="https://luisequeira612-commits.github.io/pomares-manager/">Play Online</a>
+      </p>
+    </td>
+  </tr>
+</table>

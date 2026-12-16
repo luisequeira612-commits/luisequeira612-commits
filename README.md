@@ -25,8 +25,8 @@ I'm an independent app builder who enjoys turning ideas into useful software. AI
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://gitshine.com/api?username=luisequeira612-commits&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6a0aa&icon_color=c76b7a&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics">
-  <img height="165" src="https://gitshine.com/api/top-langs/?username=luisequeira612-commits&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6a0aa&text_color=c9d1d9" alt="Most used languages">
+  <img width="42%" height="140" src="https://gitshine.com/api?username=luisequeira612-commits&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6a0aa&icon_color=c76b7a&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics">
+  <img width="42%" height="140" src="https://gitshine.com/api/top-langs/?username=luisequeira612-commits&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6a0aa&text_color=c9d1d9" alt="Most used languages">
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ I'm an independent app builder who enjoys turning ideas into useful software. AI
 ### Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=luisequeira612-commits&bg_color=0d1117&color=c9d1d9&line=c76b7a&point=e6a0aa&area=true&hide_border=true" width="100%" alt="Contribution activity graph">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=luisequeira612-commits&bg_color=0d1117&color=c9d1d9&line=c76b7a&point=e6a0aa&area=true&hide_border=true" width="82%" alt="Contribution activity graph">
 </p>
 
 ### GitHub Trophies
